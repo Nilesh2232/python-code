@@ -2,21 +2,22 @@ import requests
 url='https://fakestoreapi.com/products/1'
 
 # ! get() :-fetch data from url
-# reponse=requests.get(url)
-# data=reponse.json()
-# print(data)
+reponse=requests.get(url)
+data=reponse.json()
+print(data)
 
 # ! post() :-insert data into url
-# new_product = {
-#     "title": "New Shirt",
-#     "price": 500,
-#     "description": "Cotton shirt",
-#     "image": "https://i.pravatar.cc",
-#     "category": "clothing"
-# }
-# response = requests.post(url, json=new_product)
-# print("Status Code:", response.status_code)
-# print("Raw Response:", response.text)
+new_product = {
+    "title": "New Shirt",
+    "price": 500,
+    "description": "Cotton shirt",
+    "image": "https://i.pravatar.cc",
+    "category": "clothing",
+    "address":"mumbai"
+}
+response = requests.post(url, json=new_product)
+print("Status Code:", response.status_code)
+print("Raw Response:", response.text)
 
 # ! put() :-update whole data
 
